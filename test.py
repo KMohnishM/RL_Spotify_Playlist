@@ -10,8 +10,8 @@ from spotipy.exceptions import SpotifyException
 # ────────────────────────────────────────────────
 # Load Environment Variables
 # ────────────────────────────────────────────────
-CLIENT_ID = "b9d68e6807de4a04825489a62731999e"
-CLIENT_SECRET = "1e546cb82e1c4bf681f8d0a77a3f1a4f"
+CLIENT_ID = ""
+CLIENT_SECRET = ""
 REDIRECT_URI = "http://127.0.0.1:8888/callback"
 
 if not CLIENT_ID or not CLIENT_SECRET or not REDIRECT_URI:
