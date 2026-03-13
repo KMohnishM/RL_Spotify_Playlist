@@ -1,0 +1,9 @@
+spotipy
+python-dotenv
+torch
+numpy
+scikit-learn
+fastapi
+uvicorn
+pydantic
+python-dateutil
